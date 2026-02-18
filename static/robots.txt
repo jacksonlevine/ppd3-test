@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /api
+
+Sitemap: https://www.main.dxu8ru06vtpge.amplifyapp.com/sitemap.xml
+
+Host: www.main.dxu8ru06vtpge.amplifyapp.com

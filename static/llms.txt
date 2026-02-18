@@ -1,0 +1,15 @@
+# PurePlantD3®
+
+## Description
+Plant-based vitamin D3 sourced from pine trees, positioned as a lanolin-free alternative with multiple potency options.
+
+## Site structure
+
+### Homepage (/)
+- Explanation of vitamin D3 sourcing, contrasting pine-derived D3 with lanolin-based sources
+- Overview of the pine-based process for bio-identical cholecalciferol
+- Solar absorption quiz to help assess skin response to sun exposure and dosing needs
+- Product information, potency tiers (2,800 IU, 5,600 IU, 11,200 IU), and purchasing
+
+### Quality portal (/quality/coa)
+- Batch number or QR code lookup for certificates of analysis
